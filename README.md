@@ -8,7 +8,8 @@ e-wallets that you choose, and shows how much you can spend today.
 1. Download `pocketbook-….apk` on your phone and open it. Allow your browser to install apps if Android asks.
 2. Set up the app. It asks which banks and e-wallets you use.
 3. Open **Settings > App updates** and allow PocketBook to install updates. New versions then install while you are not
-   using the app. Older than Android 12, you confirm each update.
+   using the app. If Google Play Protect asks to check one first, tap **Scan app**, then **Install**. Older than
+   Android 12, you confirm each update.
 
 Everything you enter stays on your phone. The app has no account, no ads and no tracking. It uses the internet only to
 get new versions from this page.
